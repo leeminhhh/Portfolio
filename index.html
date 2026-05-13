@@ -35,59 +35,70 @@
 
     <!-- Hero Section -->
     <header id="home" class="hero">
-        <div class="hero-content container">
-            <h1 class="reveal">미래를 설계하는 <br><span>교육의 힘</span></h1>
-            <p class="reveal delay-1">창의적인 사고와 공감으로 성장하는 학습 공간을 만듭니다.</p>
-            <div class="hero-btns reveal delay-2">
-                <a href="#about" class="btn btn-primary">더 알아보기</a>
-                <a href="#contact" class="btn btn-outline">문의하기</a>
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-text reveal">
+                    <span class="sub-title">Education Portfolio</span>
+                    <h1>미래를 설계하는 <br>교육의 힘</h1>
+                    <p>창의적인 사고와 공감으로 성장하는 <br>학습 공간을 만듭니다.</p>
+                    <div class="hero-btns">
+                        <a href="#about" class="btn btn-primary">시작하기</a>
+                        <a href="#contact" class="btn btn-ghost">문의하기 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image reveal delay-1">
+                    <img src="images/profile.png" alt="Profile Image">
+                    <div class="hero-badge">
+                        <div class="badge-icon"><i class="fas fa-check-circle" style="color: #10b981;"></i></div>
+                        <div>
+                            <div style="font-weight: 700; font-size: 0.9rem;">공인 교육 전문가</div>
+                            <div style="font-size: 0.75rem; color: #666;">2024 Certification</div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-        <div class="hero-overlay"></div>
     </header>
 
     <!-- Profile Section -->
-    <section id="about" class="about section">
+    <section id="about" class="section">
         <div class="container">
-            <div class="about-grid">
-                <div class="about-img reveal">
-                    <div class="img-wrapper">
-                        <!-- User requested web image, using a placeholder for now as per "추후 포함 예정" -->
-                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop" alt="프로필 사진">
-                    </div>
+            <div class="about-card reveal">
+                <div class="about-img">
+                    <img src="images/profile.png" alt="Profile">
                 </div>
-                <div class="about-text reveal delay-1">
-                    <span class="sub-title">PROFILE</span>
+                <div class="about-text">
+                    <span class="sub-title">ABOUT ME</span>
                     <h2>성장을 돕는 교육 동반자</h2>
-                    <p class="slogan">"아이들의 잠재력을 깨우는 따뜻한 변화의 시작"</p>
+                    <p class="slogan" style="font-size: 1.25rem; font-weight: 600; color: var(--accent-color); margin-bottom: 1.5rem;">"아이들의 잠재력을 깨우는 따뜻한 변화의 시작"</p>
                     <div class="philosophy">
-                        <h3>교육 철학</h3>
-                        <p>모든 학생은 자신만의 고유한 빛을 가지고 있습니다. 단순한 지식 전달을 넘어, 학생들이 스스로 질문하고 해답을 찾아가는 과정에서 즐거움을 느낄 수 있는 환경을 조성하는 것이 저의 핵심 철학입니다.</p>
+                        <h3 style="margin-bottom: 0.5rem;">교육 철학</h3>
+                        <p style="color: var(--text-muted);">모든 학생은 자신만의 고유한 빛을 가지고 있습니다. 단순한 지식 전달을 넘어, 학생들이 스스로 질문하고 해답을 찾아가는 과정에서 즐거움을 느낄 수 있는 환경을 조성하는 것이 저의 핵심 철학입니다.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Card Sections (Experience, Projects, Class Management) -->
-    <section id="experience" class="cards-section section bg-light">
+    <!-- Card Sections -->
+    <section id="experience" class="section">
         <div class="container">
-            <div class="section-header">
+            <div class="section-header reveal">
                 <span class="sub-title">EXPERIENCE</span>
                 <h2>주요 경력</h2>
             </div>
             <div class="card-grid">
-                <div class="card reveal">
+                <div class="card purple reveal">
                     <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
                     <h3>초등학교 교사</h3>
                     <p>창의 융합 인재 양성을 위한 교과 과정 운영 및 학생 생활 지도 (2018 - 현재)</p>
                 </div>
-                <div class="card reveal delay-1">
+                <div class="card blue reveal">
                     <div class="card-icon"><i class="fas fa-chalkboard-user"></i></div>
                     <h3>교육 콘텐츠 개발</h3>
                     <p>디지털 리터러시 향상을 위한 에듀테크 활용 수업 모듈 기획 및 개발</p>
                 </div>
-                <div class="card reveal delay-2">
+                <div class="card green reveal">
                     <div class="card-icon"><i class="fas fa-award"></i></div>
                     <h3>우수 교사 표창</h3>
                     <p>학생 참여 중심 수업 혁신 부문 지역 교육청 우수 교사 선정 (2022)</p>
@@ -96,83 +107,39 @@
         </div>
     </section>
 
-    <section id="projects" class="cards-section section">
+    <section id="projects" class="section">
         <div class="container">
-            <div class="section-header">
+            <div class="section-header reveal">
                 <span class="sub-title">SPECIAL PROJECTS</span>
                 <h2>특색 사업</h2>
             </div>
             <div class="card-grid">
-                <div class="card reveal">
-                    <div class="card-img">
-                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=800&auto=format&fit=crop" alt="Project 1">
-                    </div>
-                    <div class="card-content">
-                        <h3>그린 스마트 스쿨</h3>
-                        <p>환경 보호와 IT 기술을 결합한 지속 가능한 교실 환경 구축 프로젝트입니다.</p>
-                    </div>
+                <div class="card blue reveal">
+                    <h3>그린 스마트 스쿨</h3>
+                    <p>환경 보호와 IT 기술을 결합한 지속 가능한 교실 환경 구축 프로젝트입니다.</p>
                 </div>
-                <div class="card reveal delay-1">
-                    <div class="card-img">
-                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800&auto=format&fit=crop" alt="Project 2">
-                    </div>
-                    <div class="card-content">
-                        <h3>감성 인문학 교실</h3>
-                        <p>독서와 토론을 통해 공감 능력을 키우는 정서 발달 지원 프로그램입니다.</p>
-                    </div>
+                <div class="card purple reveal">
+                    <h3>감성 인문학 교실</h3>
+                    <p>독서와 토론을 통해 공감 능력을 키우는 정서 발달 지원 프로그램입니다.</p>
                 </div>
-                <div class="card reveal delay-2">
-                    <div class="card-img">
-                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop" alt="Project 3">
-                    </div>
-                    <div class="card-content">
-                        <h3>코딩 꿈나무 교실</h3>
-                        <p>기초 알고리즘부터 간단한 앱 개발까지 체험하는 방과 후 활동입니다.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="management" class="cards-section section bg-light">
-        <div class="container">
-            <div class="section-header">
-                <span class="sub-title">CLASS MANAGEMENT</span>
-                <h2>학급 경영</h2>
-            </div>
-            <div class="card-grid">
-                <div class="card reveal">
-                    <h3>민주적 자치 문화</h3>
-                    <p>학생들이 스스로 규칙을 정하고 실천하는 '우리들만의 의회' 운영</p>
-                </div>
-                <div class="card reveal delay-1">
-                    <h3>1인 1역할 책임제</h3>
-                    <p>공동체 의식을 함양하기 위해 각자의 재능을 살린 학급 역할 분담</p>
-                </div>
-                <div class="card reveal delay-2">
-                    <h3>성장 기록 포트폴리오</h3>
-                    <p>매달 자신의 성취를 기록하고 공유하는 개인별 성장 앨범 제작</p>
+                <div class="card green reveal">
+                    <h3>코딩 꿈나무 교실</h3>
+                    <p>기초 알고리즘부터 간단한 앱 개발까지 체험하는 방과 후 활동입니다.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Contact Form -->
-    <section id="contact" class="contact section">
+    <section id="contact" class="section">
         <div class="container">
-            <div class="contact-box reveal">
+            <div class="contact-container reveal">
                 <div class="contact-info">
+                    <span class="sub-title">CONTACT</span>
                     <h2>함께 만들어가는 미래</h2>
-                    <p>교육에 대한 고민이나 협업 제안이 있으시다면 언제든 연락주세요.</p>
-                    <div class="contact-details">
-                        <div class="item">
-                            <i class="fas fa-envelope"></i>
-                            <span>email@example.com</span>
-                        </div>
-                        <div class="item">
-                            <i class="fas fa-location-dot"></i>
-                            <span>서울특별시 종로구</span>
-                        </div>
+                    <p style="color: var(--text-muted); margin-bottom: 2rem;">교육에 대한 고민이나 협업 제안이 있으시다면 언제든 연락주세요.</p>
+                    <div style="font-weight: 700; font-size: 1.1rem; margin-top: 2rem;">
+                        <i class="fas fa-envelope" style="margin-right: 0.5rem; color: var(--accent-color);"></i> email@example.com
                     </div>
                 </div>
                 <form class="contact-form">
@@ -183,9 +150,9 @@
                         <input type="email" placeholder="이메일" required>
                     </div>
                     <div class="form-group">
-                        <textarea rows="5" placeholder="메시지를 입력하세요" required></textarea>
+                        <textarea rows="4" placeholder="메시지를 입력하세요" required></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary">보내기</button>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">메시지 보내기</button>
                 </form>
             </div>
         </div>
